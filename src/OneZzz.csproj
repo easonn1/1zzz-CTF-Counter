@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>1zzzCTF</AssemblyName>
+    <Version>0.9.7</Version>
+    <RootNamespace>OneZzz</RootNamespace>
+    <ApplicationIcon>Assets\badge.ico</ApplicationIcon>
+    <StartupObject>OneZzz.App</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="UiChecks" />
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+    <Using Include="System.IO" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.13" />
+    <Resource Include="Assets\badge-transparent.png" />
+    <Resource Include="Assets\hanlu-light.png" />
+    <Resource Include="Assets\badge.ico" />
+    <Resource Include="Assets\tools.json" />
+  </ItemGroup>
+</Project>

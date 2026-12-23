@@ -1,0 +1,25 @@
+name: Windows
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: 编译 Windows 应用
+        run: dotnet publish src/OneZzz.csproj -c Release -r win-x64 --self-contained false -p:DebugType=None -o tmp/publish
+      - name: 验证存储、迁移、课程、撤销和图标
+        shell: pwsh
+        run: |
+          foreach ($suite in 'checks', 'checks-paths', 'checks-study', 'checks-history', 'checks-icons') {
+            dotnet run --project $suite -c Release
+            if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          }
+      - name: 编译桌面交互检查
+        run: dotnet build checks-ui/UiChecks.csproj -c Release

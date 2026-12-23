@@ -1,0 +1,1372 @@
+[
+  {
+    "Name": "Metasploit",
+    "Category": "工控 / 扩展",
+    "Purpose": "扩展学习"
+  },
+  {
+    "Name": "010 Editor",
+    "Category": "基础",
+    "Purpose": "十六进制编辑与文件模板"
+  },
+  {
+    "Name": "CyberChef",
+    "Category": "基础",
+    "Purpose": "数据格式转换"
+  },
+  {
+    "Name": "IDA Pro",
+    "Category": "基础",
+    "Purpose": "开发辅助"
+  },
+  {
+    "Name": "Notepad++",
+    "Category": "基础",
+    "Purpose": "文本编辑"
+  },
+  {
+    "Name": "PyCharm",
+    "Category": "基础",
+    "Purpose": "Python 开发环境"
+  },
+  {
+    "Name": "Python 3",
+    "Category": "基础",
+    "Purpose": "脚本编写与数据处理"
+  },
+  {
+    "Name": "Typora",
+    "Category": "基础",
+    "Purpose": "Markdown 写作"
+  },
+  {
+    "Name": "VMware Workstation",
+    "Category": "基础",
+    "Purpose": "虚拟机管理"
+  },
+  {
+    "Name": "VS Code",
+    "Category": "基础",
+    "Purpose": "代码编辑与调试"
+  },
+  {
+    "Name": "Watt Toolkit",
+    "Category": "基础",
+    "Purpose": "开发辅助"
+  },
+  {
+    "Name": "GNU Radio",
+    "Category": "无线电",
+    "Purpose": "信号处理"
+  },
+  {
+    "Name": "inspectrum",
+    "Category": "无线电",
+    "Purpose": "频谱查看"
+  },
+  {
+    "Name": "URH",
+    "Category": "无线电",
+    "Purpose": "无线信号学习"
+  },
+  {
+    "Name": "adb",
+    "Category": "Android",
+    "Purpose": "Android 设备调试"
+  },
+  {
+    "Name": "apktool",
+    "Category": "Android",
+    "Purpose": "移动应用开发"
+  },
+  {
+    "Name": "drozer",
+    "Category": "Android",
+    "Purpose": "移动应用开发"
+  },
+  {
+    "Name": "JADX",
+    "Category": "Android",
+    "Purpose": "Android 程序阅读"
+  },
+  {
+    "Name": "objection",
+    "Category": "Android",
+    "Purpose": "移动应用开发"
+  },
+  {
+    "Name": "Echidna",
+    "Category": "Blockchain",
+    "Purpose": "区块链开发"
+  },
+  {
+    "Name": "Foundry",
+    "Category": "Blockchain",
+    "Purpose": "智能合约开发与测试"
+  },
+  {
+    "Name": "heimdall-rs",
+    "Category": "Blockchain",
+    "Purpose": "区块链开发"
+  },
+  {
+    "Name": "Mythril",
+    "Category": "Blockchain",
+    "Purpose": "区块链开发"
+  },
+  {
+    "Name": "Remix",
+    "Category": "Blockchain",
+    "Purpose": "智能合约开发环境"
+  },
+  {
+    "Name": "Slither",
+    "Category": "Blockchain",
+    "Purpose": "区块链开发"
+  },
+  {
+    "Name": "factordb",
+    "Category": "Crypto",
+    "Purpose": "数学与密码学基础"
+  },
+  {
+    "Name": "gmpy2",
+    "Category": "Crypto",
+    "Purpose": "数学与密码学基础"
+  },
+  {
+    "Name": "hashpump",
+    "Category": "Crypto",
+    "Purpose": "数学与密码学基础"
+  },
+  {
+    "Name": "openssl",
+    "Category": "Crypto",
+    "Purpose": "数学与密码学基础"
+  },
+  {
+    "Name": "primefac",
+    "Category": "Crypto",
+    "Purpose": "数学与密码学基础"
+  },
+  {
+    "Name": "pycryptodome",
+    "Category": "Crypto",
+    "Purpose": "数学与密码学基础"
+  },
+  {
+    "Name": "RsaCtfTool",
+    "Category": "Crypto",
+    "Purpose": "密码学学习"
+  },
+  {
+    "Name": "SageMath",
+    "Category": "Crypto",
+    "Purpose": "数学计算环境"
+  },
+  {
+    "Name": "sympy",
+    "Category": "Crypto",
+    "Purpose": "符号计算"
+  },
+  {
+    "Name": "yafu",
+    "Category": "Crypto",
+    "Purpose": "数学与密码学基础"
+  },
+  {
+    "Name": "z3-solver",
+    "Category": "Crypto",
+    "Purpose": "约束求解"
+  },
+  {
+    "Name": "7-Zip",
+    "Category": "Misc",
+    "Purpose": "压缩文件与归档管理"
+  },
+  {
+    "Name": "百度识图",
+    "Category": "Misc",
+    "Purpose": "公开资料与地理信息"
+  },
+  {
+    "Name": "纯真库",
+    "Category": "Misc",
+    "Purpose": "公开资料与地理信息"
+  },
+  {
+    "Name": "谛听 ditecting",
+    "Category": "Misc",
+    "Purpose": "公开资料与地理信息"
+  },
+  {
+    "Name": "街景",
+    "Category": "Misc",
+    "Purpose": "公开资料与地理信息"
+  },
+  {
+    "Name": "密码机器",
+    "Category": "Misc",
+    "Purpose": "字符编码与密码学基础"
+  },
+  {
+    "Name": "摩尔斯在线",
+    "Category": "Misc",
+    "Purpose": "音频与信号"
+  },
+  {
+    "Name": "厦大 ph0en1x",
+    "Category": "Misc",
+    "Purpose": "字符编码与密码学基础"
+  },
+  {
+    "Name": "随波逐流",
+    "Category": "Misc",
+    "Purpose": "字符编码与密码学基础"
+  },
+  {
+    "Name": "图寻",
+    "Category": "Misc",
+    "Purpose": "公开资料与地理信息"
+  },
+  {
+    "Name": "ab126",
+    "Category": "Misc",
+    "Purpose": "字符编码与密码学基础"
+  },
+  {
+    "Name": "Adobe Audition",
+    "Category": "Misc",
+    "Purpose": "多轨音频编辑"
+  },
+  {
+    "Name": "aircrack-ng 套件",
+    "Category": "Misc",
+    "Purpose": "网络数据格式"
+  },
+  {
+    "Name": "Alternate Stream View",
+    "Category": "Misc",
+    "Purpose": "磁盘与文件系统"
+  },
+  {
+    "Name": "ARCHPR",
+    "Category": "Misc",
+    "Purpose": "压缩包格式"
+  },
+  {
+    "Name": "Audacity",
+    "Category": "Misc",
+    "Purpose": "音频剪辑与频谱查看"
+  },
+  {
+    "Name": "Autopsy",
+    "Category": "Misc",
+    "Purpose": "数字取证学习"
+  },
+  {
+    "Name": "b64stego",
+    "Category": "Misc",
+    "Purpose": "图像与视觉信息"
+  },
+  {
+    "Name": "Bandizip",
+    "Category": "Misc",
+    "Purpose": "归档文件管理"
+  },
+  {
+    "Name": "binwalk",
+    "Category": "Misc",
+    "Purpose": "文件格式与元数据"
+  },
+  {
+    "Name": "bkcrack",
+    "Category": "Misc",
+    "Purpose": "压缩包格式"
+  },
+  {
+    "Name": "BruteShark",
+    "Category": "Misc",
+    "Purpose": "网络数据格式"
+  },
+  {
+    "Name": "bytearray",
+    "Category": "Misc",
+    "Purpose": "文件格式与元数据"
+  },
+  {
+    "Name": "CAP4",
+    "Category": "Misc",
+    "Purpose": "字符编码与密码学基础"
+  },
+  {
+    "Name": "chaosreader",
+    "Category": "Misc",
+    "Purpose": "网络数据格式"
+  },
+  {
+    "Name": "Ciphey",
+    "Category": "Misc",
+    "Purpose": "字符编码与密码学基础"
+  },
+  {
+    "Name": "coagula",
+    "Category": "Misc",
+    "Purpose": "音频与信号"
+  },
+  {
+    "Name": "dd",
+    "Category": "Misc",
+    "Purpose": "文件格式与元数据"
+  },
+  {
+    "Name": "DeepSound",
+    "Category": "Misc",
+    "Purpose": "音频与信号"
+  },
+  {
+    "Name": "dnscat2",
+    "Category": "Misc",
+    "Purpose": "网络数据格式"
+  },
+  {
+    "Name": "EasyRecovery",
+    "Category": "Misc",
+    "Purpose": "磁盘与文件系统"
+  },
+  {
+    "Name": "Elcomsoft Forensic Disk Decryptor",
+    "Category": "Misc",
+    "Purpose": "磁盘与文件系统"
+  },
+  {
+    "Name": "exiftool",
+    "Category": "Misc",
+    "Purpose": "查看文件元数据"
+  },
+  {
+    "Name": "extract_compressed_fs",
+    "Category": "Misc",
+    "Purpose": "磁盘与文件系统"
+  },
+  {
+    "Name": "F5-steganography",
+    "Category": "Misc",
+    "Purpose": "图像与视觉信息"
+  },
+  {
+    "Name": "fcrackzip",
+    "Category": "Misc",
+    "Purpose": "压缩包格式"
+  },
+  {
+    "Name": "file",
+    "Category": "Misc",
+    "Purpose": "识别文件类型"
+  },
+  {
+    "Name": "FOFA",
+    "Category": "Misc",
+    "Purpose": "公开资料与地理信息"
+  },
+  {
+    "Name": "foremost",
+    "Category": "Misc",
+    "Purpose": "文件格式与元数据"
+  },
+  {
+    "Name": "FTK Imager",
+    "Category": "Misc",
+    "Purpose": "查看磁盘镜像和文件系统"
+  },
+  {
+    "Name": "GeoGuessr",
+    "Category": "Misc",
+    "Purpose": "公开资料与地理信息"
+  },
+  {
+    "Name": "GeoIP",
+    "Category": "Misc",
+    "Purpose": "公开资料与地理信息"
+  },
+  {
+    "Name": "GIMP",
+    "Category": "Misc",
+    "Purpose": "图像编辑"
+  },
+  {
+    "Name": "gnuplot",
+    "Category": "Misc",
+    "Purpose": "函数与数据绘图"
+  },
+  {
+    "Name": "Google Earth",
+    "Category": "Misc",
+    "Purpose": "地理影像浏览"
+  },
+  {
+    "Name": "Google Hacking Database",
+    "Category": "Misc",
+    "Purpose": "公开资料与地理信息"
+  },
+  {
+    "Name": "Google Lens",
+    "Category": "Misc",
+    "Purpose": "公开资料与地理信息"
+  },
+  {
+    "Name": "guballa Vigenère Solver",
+    "Category": "Misc",
+    "Purpose": "字符编码与密码学基础"
+  },
+  {
+    "Name": "hashcat",
+    "Category": "Misc",
+    "Purpose": "压缩包格式"
+  },
+  {
+    "Name": "HexEditor",
+    "Category": "Misc",
+    "Purpose": "文件格式与元数据"
+  },
+  {
+    "Name": "Hunter",
+    "Category": "Misc",
+    "Purpose": "公开资料与地理信息"
+  },
+  {
+    "Name": "ImageMagick",
+    "Category": "Misc",
+    "Purpose": "图像格式转换"
+  },
+  {
+    "Name": "IP2Location",
+    "Category": "Misc",
+    "Purpose": "公开资料与地理信息"
+  },
+  {
+    "Name": "john",
+    "Category": "Misc",
+    "Purpose": "压缩包格式"
+  },
+  {
+    "Name": "JPHS",
+    "Category": "Misc",
+    "Purpose": "图像与视觉信息"
+  },
+  {
+    "Name": "JPK",
+    "Category": "Misc",
+    "Purpose": "字符编码与密码学基础"
+  },
+  {
+    "Name": "jsfuck.com",
+    "Category": "Misc",
+    "Purpose": "字符编码与密码学基础"
+  },
+  {
+    "Name": "Loki",
+    "Category": "Misc",
+    "Purpose": "内存取证"
+  },
+  {
+    "Name": "losetup + mount",
+    "Category": "Misc",
+    "Purpose": "磁盘与文件系统"
+  },
+  {
+    "Name": "LovelyMem",
+    "Category": "Misc",
+    "Purpose": "内存取证"
+  },
+  {
+    "Name": "Maltego",
+    "Category": "Misc",
+    "Purpose": "公开资料与地理信息"
+  },
+  {
+    "Name": "MedAnalyze",
+    "Category": "Misc",
+    "Purpose": "磁盘与文件系统"
+  },
+  {
+    "Name": "mkisofs + create_compressed_fs",
+    "Category": "Misc",
+    "Purpose": "磁盘与文件系统"
+  },
+  {
+    "Name": "MMSSTV",
+    "Category": "Misc",
+    "Purpose": "音频与信号"
+  },
+  {
+    "Name": "Morze",
+    "Category": "Misc",
+    "Purpose": "音频与信号"
+  },
+  {
+    "Name": "Mp3Stego",
+    "Category": "Misc",
+    "Purpose": "音频与信号"
+  },
+  {
+    "Name": "mygeocachingprofile",
+    "Category": "Misc",
+    "Purpose": "字符编码与密码学基础"
+  },
+  {
+    "Name": "NetworkMiner",
+    "Category": "Misc",
+    "Purpose": "网络数据格式"
+  },
+  {
+    "Name": "OpenStego",
+    "Category": "Misc",
+    "Purpose": "图像与视觉信息"
+  },
+  {
+    "Name": "OurSecret",
+    "Category": "Misc",
+    "Purpose": "图像与视觉信息"
+  },
+  {
+    "Name": "OutGuess",
+    "Category": "Misc",
+    "Purpose": "图像与视觉信息"
+  },
+  {
+    "Name": "Passware Kit Forensic",
+    "Category": "Misc",
+    "Purpose": "磁盘与文件系统"
+  },
+  {
+    "Name": "PcapFix",
+    "Category": "Misc",
+    "Purpose": "网络数据格式"
+  },
+  {
+    "Name": "photorec",
+    "Category": "Misc",
+    "Purpose": "文件恢复"
+  },
+  {
+    "Name": "Pillow",
+    "Category": "Misc",
+    "Purpose": "图像处理库"
+  },
+  {
+    "Name": "planetcalc",
+    "Category": "Misc",
+    "Purpose": "字符编码与密码学基础"
+  },
+  {
+    "Name": "pngcheck",
+    "Category": "Misc",
+    "Purpose": "PNG 格式检查"
+  },
+  {
+    "Name": "PYG 密码学综合工具",
+    "Category": "Misc",
+    "Purpose": "字符编码与密码学基础"
+  },
+  {
+    "Name": "python -m dis",
+    "Category": "Misc",
+    "Purpose": "数据处理"
+  },
+  {
+    "Name": "Python pyzbar",
+    "Category": "Misc",
+    "Purpose": "图像与视觉信息"
+  },
+  {
+    "Name": "Python struct",
+    "Category": "Misc",
+    "Purpose": "文件格式与元数据"
+  },
+  {
+    "Name": "qqxiuzi",
+    "Category": "Misc",
+    "Purpose": "字符编码与密码学基础"
+  },
+  {
+    "Name": "QRazy Box",
+    "Category": "Misc",
+    "Purpose": "图像与视觉信息"
+  },
+  {
+    "Name": "QSSTV",
+    "Category": "Misc",
+    "Purpose": "音频与信号"
+  },
+  {
+    "Name": "quipqiup.com",
+    "Category": "Misc",
+    "Purpose": "字符编码与密码学基础"
+  },
+  {
+    "Name": "RarCrack",
+    "Category": "Misc",
+    "Purpose": "压缩包格式"
+  },
+  {
+    "Name": "Redline",
+    "Category": "Misc",
+    "Purpose": "内存取证"
+  },
+  {
+    "Name": "Rekall",
+    "Category": "Misc",
+    "Purpose": "内存取证"
+  },
+  {
+    "Name": "rumkin.com/tools/cipher",
+    "Category": "Misc",
+    "Purpose": "字符编码与密码学基础"
+  },
+  {
+    "Name": "shellcodeexec",
+    "Category": "Misc",
+    "Purpose": "数据处理"
+  },
+  {
+    "Name": "Shodan",
+    "Category": "Misc",
+    "Purpose": "公开资料与地理信息"
+  },
+  {
+    "Name": "SilentEye",
+    "Category": "Misc",
+    "Purpose": "图像与视觉信息"
+  },
+  {
+    "Name": "Sonic Visualiser",
+    "Category": "Misc",
+    "Purpose": "音频可视化"
+  },
+  {
+    "Name": "Spek",
+    "Category": "Misc",
+    "Purpose": "音频频谱查看"
+  },
+  {
+    "Name": "SpiderFoot",
+    "Category": "Misc",
+    "Purpose": "公开资料与地理信息"
+  },
+  {
+    "Name": "Stegdetect",
+    "Category": "Misc",
+    "Purpose": "图像与视觉信息"
+  },
+  {
+    "Name": "steghide",
+    "Category": "Misc",
+    "Purpose": "图像与视觉信息"
+  },
+  {
+    "Name": "Stegosaurus",
+    "Category": "Misc",
+    "Purpose": "数据处理"
+  },
+  {
+    "Name": "stegseek",
+    "Category": "Misc",
+    "Purpose": "图像与视觉信息"
+  },
+  {
+    "Name": "Stegsolve",
+    "Category": "Misc",
+    "Purpose": "图像与视觉信息"
+  },
+  {
+    "Name": "strings",
+    "Category": "Misc",
+    "Purpose": "列出可读字符串"
+  },
+  {
+    "Name": "tc711",
+    "Category": "Misc",
+    "Purpose": "字符编码与密码学基础"
+  },
+  {
+    "Name": "tcpdump",
+    "Category": "Misc",
+    "Purpose": "扩展学习"
+  },
+  {
+    "Name": "tcpxtract",
+    "Category": "Misc",
+    "Purpose": "网络数据格式"
+  },
+  {
+    "Name": "testdisk",
+    "Category": "Misc",
+    "Purpose": "磁盘分区恢复"
+  },
+  {
+    "Name": "TinEye",
+    "Category": "Misc",
+    "Purpose": "公开资料与地理信息"
+  },
+  {
+    "Name": "tshark",
+    "Category": "Misc",
+    "Purpose": "网络数据格式"
+  },
+  {
+    "Name": "UsbKeyboardDataHacker",
+    "Category": "Misc",
+    "Purpose": "网络数据格式"
+  },
+  {
+    "Name": "UsbMiceDataHacker",
+    "Category": "Misc",
+    "Purpose": "网络数据格式"
+  },
+  {
+    "Name": "Volatility 2",
+    "Category": "Misc",
+    "Purpose": "内存取证学习"
+  },
+  {
+    "Name": "Volatility 3",
+    "Category": "Misc",
+    "Purpose": "内存取证学习"
+  },
+  {
+    "Name": "web.chacuo",
+    "Category": "Misc",
+    "Purpose": "字符编码与密码学基础"
+  },
+  {
+    "Name": "whois",
+    "Category": "Misc",
+    "Purpose": "公开资料与地理信息"
+  },
+  {
+    "Name": "WinHex",
+    "Category": "Misc",
+    "Purpose": "十六进制文件查看"
+  },
+  {
+    "Name": "Wireshark",
+    "Category": "Misc",
+    "Purpose": "网络协议学习"
+  },
+  {
+    "Name": "zbarimg",
+    "Category": "Misc",
+    "Purpose": "图像与视觉信息"
+  },
+  {
+    "Name": "Ziperello",
+    "Category": "Misc",
+    "Purpose": "压缩包格式"
+  },
+  {
+    "Name": "ZoomEye",
+    "Category": "Misc",
+    "Purpose": "公开资料与地理信息"
+  },
+  {
+    "Name": "zsteg",
+    "Category": "Misc",
+    "Purpose": "图像与视觉信息"
+  },
+  {
+    "Name": "angr",
+    "Category": "Pwn",
+    "Purpose": "系统编程基础"
+  },
+  {
+    "Name": "angrop",
+    "Category": "Pwn",
+    "Purpose": "系统编程基础"
+  },
+  {
+    "Name": "checksec",
+    "Category": "Pwn",
+    "Purpose": "系统编程基础"
+  },
+  {
+    "Name": "extract-vmlinux",
+    "Category": "Pwn",
+    "Purpose": "系统编程基础"
+  },
+  {
+    "Name": "gdb-multiarch",
+    "Category": "Pwn",
+    "Purpose": "开发环境与调试"
+  },
+  {
+    "Name": "gdbserver",
+    "Category": "Pwn",
+    "Purpose": "开发环境与调试"
+  },
+  {
+    "Name": "GEF",
+    "Category": "Pwn",
+    "Purpose": "开发环境与调试"
+  },
+  {
+    "Name": "how2heap",
+    "Category": "Pwn",
+    "Purpose": "系统编程基础"
+  },
+  {
+    "Name": "LazyIDA",
+    "Category": "Pwn",
+    "Purpose": "系统编程基础"
+  },
+  {
+    "Name": "libc-database",
+    "Category": "Pwn",
+    "Purpose": "系统编程基础"
+  },
+  {
+    "Name": "libc6-dbg",
+    "Category": "Pwn",
+    "Purpose": "开发环境与调试"
+  },
+  {
+    "Name": "LibcSearcher",
+    "Category": "Pwn",
+    "Purpose": "系统编程基础"
+  },
+  {
+    "Name": "one_gadget",
+    "Category": "Pwn",
+    "Purpose": "系统编程基础"
+  },
+  {
+    "Name": "patchelf",
+    "Category": "Pwn",
+    "Purpose": "系统编程基础"
+  },
+  {
+    "Name": "peda",
+    "Category": "Pwn",
+    "Purpose": "开发环境与调试"
+  },
+  {
+    "Name": "pwndbg",
+    "Category": "Pwn",
+    "Purpose": "开发环境与调试"
+  },
+  {
+    "Name": "Pwngdb",
+    "Category": "Pwn",
+    "Purpose": "系统编程基础"
+  },
+  {
+    "Name": "pwntools",
+    "Category": "Pwn",
+    "Purpose": "开发环境与调试"
+  },
+  {
+    "Name": "ROPgadget",
+    "Category": "Pwn",
+    "Purpose": "系统编程基础"
+  },
+  {
+    "Name": "ropper",
+    "Category": "Pwn",
+    "Purpose": "系统编程基础"
+  },
+  {
+    "Name": "seccomp-tools",
+    "Category": "Pwn",
+    "Purpose": "系统编程基础"
+  },
+  {
+    "Name": "ThreadSanitizer",
+    "Category": "Pwn",
+    "Purpose": "线程数据竞争检查"
+  },
+  {
+    "Name": "Winchecksec",
+    "Category": "Pwn",
+    "Purpose": "系统编程基础"
+  },
+  {
+    "Name": "Binary Ninja",
+    "Category": "Reverse",
+    "Purpose": "程序结构阅读"
+  },
+  {
+    "Name": "capstone",
+    "Category": "Reverse",
+    "Purpose": "程序分析与仿真"
+  },
+  {
+    "Name": "CFF Explorer",
+    "Category": "Reverse",
+    "Purpose": "可执行文件格式"
+  },
+  {
+    "Name": "Cheat Engine",
+    "Category": "Reverse",
+    "Purpose": "程序调试"
+  },
+  {
+    "Name": "Cutter",
+    "Category": "Reverse",
+    "Purpose": "程序结构阅读"
+  },
+  {
+    "Name": "DIE",
+    "Category": "Reverse",
+    "Purpose": "可执行文件格式"
+  },
+  {
+    "Name": "dnSpy",
+    "Category": "Reverse",
+    "Purpose": "编程语言与字节码"
+  },
+  {
+    "Name": "DOSBox",
+    "Category": "Reverse",
+    "Purpose": "DOS 模拟环境"
+  },
+  {
+    "Name": "DynamoRIO",
+    "Category": "Reverse",
+    "Purpose": "程序调试"
+  },
+  {
+    "Name": "Exeinfo PE",
+    "Category": "Reverse",
+    "Purpose": "可执行文件格式"
+  },
+  {
+    "Name": "frida",
+    "Category": "Reverse",
+    "Purpose": "程序调试"
+  },
+  {
+    "Name": "GDB",
+    "Category": "Reverse",
+    "Purpose": "程序调试"
+  },
+  {
+    "Name": "Ghidra",
+    "Category": "Reverse",
+    "Purpose": "程序结构阅读"
+  },
+  {
+    "Name": "ILSpy",
+    "Category": "Reverse",
+    "Purpose": "编程语言与字节码"
+  },
+  {
+    "Name": "Intel Pin",
+    "Category": "Reverse",
+    "Purpose": "程序调试"
+  },
+  {
+    "Name": "JEB",
+    "Category": "Reverse",
+    "Purpose": "程序结构阅读"
+  },
+  {
+    "Name": "keystone",
+    "Category": "Reverse",
+    "Purpose": "程序分析与仿真"
+  },
+  {
+    "Name": "LoadPE",
+    "Category": "Reverse",
+    "Purpose": "可执行文件格式"
+  },
+  {
+    "Name": "ltrace",
+    "Category": "Reverse",
+    "Purpose": "程序调试"
+  },
+  {
+    "Name": "manticore",
+    "Category": "Reverse",
+    "Purpose": "程序分析与仿真"
+  },
+  {
+    "Name": "objdump",
+    "Category": "Reverse",
+    "Purpose": "查看目标文件信息"
+  },
+  {
+    "Name": "OllyDbg",
+    "Category": "Reverse",
+    "Purpose": "程序调试"
+  },
+  {
+    "Name": "PE-bear",
+    "Category": "Reverse",
+    "Purpose": "可执行文件格式"
+  },
+  {
+    "Name": "PEiD",
+    "Category": "Reverse",
+    "Purpose": "可执行文件格式"
+  },
+  {
+    "Name": "pycdas",
+    "Category": "Reverse",
+    "Purpose": "编程语言与字节码"
+  },
+  {
+    "Name": "pycdc",
+    "Category": "Reverse",
+    "Purpose": "编程语言与字节码"
+  },
+  {
+    "Name": "pyinstxtractor",
+    "Category": "Reverse",
+    "Purpose": "编程语言与字节码"
+  },
+  {
+    "Name": "QEMU",
+    "Category": "Reverse",
+    "Purpose": "系统模拟与虚拟化"
+  },
+  {
+    "Name": "qiling",
+    "Category": "Reverse",
+    "Purpose": "程序调试"
+  },
+  {
+    "Name": "radare2",
+    "Category": "Reverse",
+    "Purpose": "程序结构阅读"
+  },
+  {
+    "Name": "readelf",
+    "Category": "Reverse",
+    "Purpose": "查看 ELF 文件结构"
+  },
+  {
+    "Name": "RetDec",
+    "Category": "Reverse",
+    "Purpose": "程序结构阅读"
+  },
+  {
+    "Name": "rizin",
+    "Category": "Reverse",
+    "Purpose": "程序结构阅读"
+  },
+  {
+    "Name": "strace",
+    "Category": "Reverse",
+    "Purpose": "程序调试"
+  },
+  {
+    "Name": "Triton",
+    "Category": "Reverse",
+    "Purpose": "程序分析与仿真"
+  },
+  {
+    "Name": "unicorn",
+    "Category": "Reverse",
+    "Purpose": "程序分析与仿真"
+  },
+  {
+    "Name": "unidbg",
+    "Category": "Reverse",
+    "Purpose": "程序分析与仿真"
+  },
+  {
+    "Name": "UPX",
+    "Category": "Reverse",
+    "Purpose": "可执行文件封装"
+  },
+  {
+    "Name": "WinDbg",
+    "Category": "Reverse",
+    "Purpose": "Windows 程序调试"
+  },
+  {
+    "Name": "x32dbg",
+    "Category": "Reverse",
+    "Purpose": "程序调试"
+  },
+  {
+    "Name": "x64dbg",
+    "Category": "Reverse",
+    "Purpose": "程序调试"
+  },
+  {
+    "Name": "菜刀",
+    "Category": "Web",
+    "Purpose": "Web 环境"
+  },
+  {
+    "Name": "御剑后台扫描",
+    "Category": "Web",
+    "Purpose": "Web 资源管理"
+  },
+  {
+    "Name": "AntSword",
+    "Category": "Web",
+    "Purpose": "Web 环境"
+  },
+  {
+    "Name": "Apifox",
+    "Category": "Web",
+    "Purpose": "接口设计与文档"
+  },
+  {
+    "Name": "Behinder",
+    "Category": "Web",
+    "Purpose": "Web 环境"
+  },
+  {
+    "Name": "Burp Suite",
+    "Category": "Web",
+    "Purpose": "浏览器与 HTTP"
+  },
+  {
+    "Name": "c-jwt-cracker",
+    "Category": "Web",
+    "Purpose": "身份认证与数据格式"
+  },
+  {
+    "Name": "ceye.io",
+    "Category": "Web",
+    "Purpose": "浏览器与 HTTP"
+  },
+  {
+    "Name": "CTFHub 技能树",
+    "Category": "Web",
+    "Purpose": "本地开发与教学环境"
+  },
+  {
+    "Name": "curl",
+    "Category": "Web",
+    "Purpose": "浏览器与 HTTP"
+  },
+  {
+    "Name": "dirb",
+    "Category": "Web",
+    "Purpose": "Web 资源管理"
+  },
+  {
+    "Name": "dirsearch",
+    "Category": "Web",
+    "Purpose": "Web 资源管理"
+  },
+  {
+    "Name": "DNSLog",
+    "Category": "Web",
+    "Purpose": "浏览器与 HTTP"
+  },
+  {
+    "Name": "Docker",
+    "Category": "Web",
+    "Purpose": "容器环境管理"
+  },
+  {
+    "Name": "ds_store_exp",
+    "Category": "Web",
+    "Purpose": "Web 资源管理"
+  },
+  {
+    "Name": "dvcs-ripper",
+    "Category": "Web",
+    "Purpose": "Web 资源管理"
+  },
+  {
+    "Name": "DVWA",
+    "Category": "Web",
+    "Purpose": "本地开发与教学环境"
+  },
+  {
+    "Name": "Fenjing",
+    "Category": "Web",
+    "Purpose": "模板引擎"
+  },
+  {
+    "Name": "ffuf",
+    "Category": "Web",
+    "Purpose": "Web 资源管理"
+  },
+  {
+    "Name": "gau",
+    "Category": "Web",
+    "Purpose": "Web 资源管理"
+  },
+  {
+    "Name": "GitHack",
+    "Category": "Web",
+    "Purpose": "Web 资源管理"
+  },
+  {
+    "Name": "GitHacker",
+    "Category": "Web",
+    "Purpose": "Web 资源管理"
+  },
+  {
+    "Name": "gobuster",
+    "Category": "Web",
+    "Purpose": "Web 资源管理"
+  },
+  {
+    "Name": "Godzilla",
+    "Category": "Web",
+    "Purpose": "Web 环境"
+  },
+  {
+    "Name": "Gopherus",
+    "Category": "Web",
+    "Purpose": "网络协议"
+  },
+  {
+    "Name": "HackBar",
+    "Category": "Web",
+    "Purpose": "浏览器与 HTTP"
+  },
+  {
+    "Name": "httpx",
+    "Category": "Web",
+    "Purpose": "浏览器与 HTTP"
+  },
+  {
+    "Name": "JNDIMap",
+    "Category": "Web",
+    "Purpose": "序列化与中间件"
+  },
+  {
+    "Name": "JSFinder",
+    "Category": "Web",
+    "Purpose": "Web 资源管理"
+  },
+  {
+    "Name": "jwt_tool",
+    "Category": "Web",
+    "Purpose": "身份认证与数据格式"
+  },
+  {
+    "Name": "jwt.io",
+    "Category": "Web",
+    "Purpose": "身份认证与数据格式"
+  },
+  {
+    "Name": "marshalsec",
+    "Category": "Web",
+    "Purpose": "序列化与中间件"
+  },
+  {
+    "Name": "nc",
+    "Category": "Web",
+    "Purpose": "Web 环境"
+  },
+  {
+    "Name": "nmap",
+    "Category": "Web",
+    "Purpose": "Web 资源管理"
+  },
+  {
+    "Name": "phpggc",
+    "Category": "Web",
+    "Purpose": "序列化与中间件"
+  },
+  {
+    "Name": "phpStudy",
+    "Category": "Web",
+    "Purpose": "本地开发与教学环境"
+  },
+  {
+    "Name": "Postman",
+    "Category": "Web",
+    "Purpose": "接口调试"
+  },
+  {
+    "Name": "Seay-SVN",
+    "Category": "Web",
+    "Purpose": "Web 资源管理"
+  },
+  {
+    "Name": "SecretFinder",
+    "Category": "Web",
+    "Purpose": "Web 资源管理"
+  },
+  {
+    "Name": "ShiroAttack2",
+    "Category": "Web",
+    "Purpose": "序列化与中间件"
+  },
+  {
+    "Name": "sqli-labs",
+    "Category": "Web",
+    "Purpose": "本地开发与教学环境"
+  },
+  {
+    "Name": "Tamper Data",
+    "Category": "Web",
+    "Purpose": "浏览器与 HTTP"
+  },
+  {
+    "Name": "TPlayload",
+    "Category": "Web",
+    "Purpose": "模板引擎"
+  },
+  {
+    "Name": "TscanPlus",
+    "Category": "Web",
+    "Purpose": "Web 资源管理"
+  },
+  {
+    "Name": "upload-labs",
+    "Category": "Web",
+    "Purpose": "本地开发与教学环境"
+  },
+  {
+    "Name": "URLFinder",
+    "Category": "Web",
+    "Purpose": "Web 资源管理"
+  },
+  {
+    "Name": "uTools + Shell 生成器",
+    "Category": "Web",
+    "Purpose": "Web 环境"
+  },
+  {
+    "Name": "vulhub",
+    "Category": "Web",
+    "Purpose": "本地开发与教学环境"
+  },
+  {
+    "Name": "wappalyzer",
+    "Category": "Web",
+    "Purpose": "Web 资源管理"
+  },
+  {
+    "Name": "waybackurls",
+    "Category": "Web",
+    "Purpose": "Web 资源管理"
+  },
+  {
+    "Name": "weevely",
+    "Category": "Web",
+    "Purpose": "Web 环境"
+  },
+  {
+    "Name": "whatweb",
+    "Category": "Web",
+    "Purpose": "Web 资源管理"
+  },
+  {
+    "Name": "xxe-lab",
+    "Category": "Web",
+    "Purpose": "本地开发与教学环境"
+  },
+  {
+    "Name": "Yakit",
+    "Category": "Web",
+    "Purpose": "浏览器与 HTTP"
+  },
+  {
+    "Name": "ysoserial",
+    "Category": "Web",
+    "Purpose": "序列化与中间件"
+  }
+]

@@ -1,0 +1,26 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="NightBackground" Color="#101117"/>
+    <SolidColorBrush x:Key="NeonInk" Color="#F8C467"/>
+    <SolidColorBrush x:Key="ModePrimary" Color="#77511F"/>
+    <SolidColorBrush x:Key="ModeSlider" Color="#F8C467"/>
+    <SolidColorBrush x:Key="ModeCard" Color="#1E2025"/>
+    <SolidColorBrush x:Key="ModeGlassLine" Color="#3A3939"/>
+    <SolidColorBrush x:Key="ModeFrameLine" Color="#282C38"/>
+    <RadialGradientBrush x:Key="ModeGlowTop"><GradientStop Color="#45885419" Offset="0"/><GradientStop Color="#00101117" Offset="1"/></RadialGradientBrush>
+    <SolidColorBrush x:Key="ModeGlowBottom" Color="#00101117"/>
+    <SolidColorBrush x:Key="ModeText" Color="#E4E5EC"/>
+    <SolidColorBrush x:Key="ModeAccent" Color="#F8C467"/><SolidColorBrush x:Key="ModeAccentSoft" Color="#FFDB94"/>
+    <SolidColorBrush x:Key="ModeMuted" Color="#9299AA"/><SolidColorBrush x:Key="ModeSoftText" Color="#BCC1CF"/>
+    <SolidColorBrush x:Key="ModeLine" Color="#2B303D"/><SolidColorBrush x:Key="ModeHoverLine" Color="#B78A48"/>
+    <SolidColorBrush x:Key="ModeInput" Color="#141720"/>
+    <SolidColorBrush x:Key="ModeSurface" Color="#1E2025"/>
+    <SolidColorBrush x:Key="ModeSurfaceRaised" Color="#292930"/>
+    <SolidColorBrush x:Key="ModeSelected" Color="#392F1E"/>
+    <SolidColorBrush x:Key="ModeSelectedLine" Color="#896332"/><SolidColorBrush x:Key="ModeSelectedText" Color="#E4E5EC"/>
+    <SolidColorBrush x:Key="ModeHeader" Color="#14161D"/><SolidColorBrush x:Key="ModeSidebar" Color="#12141B"/>
+    <SolidColorBrush x:Key="ModeBottom" Color="#151820"/><SolidColorBrush x:Key="ModeTrack" Color="#2B303D"/>
+    <SolidColorBrush x:Key="ModeTable" Color="#191B21"/><SolidColorBrush x:Key="ModeTableHeader" Color="#292930"/>
+    <SolidColorBrush x:Key="ModeTableSelected" Color="#352D21"/><SolidColorBrush x:Key="ModeTableAlt" Color="#1D1F25"/>
+    <SolidColorBrush x:Key="ModeSubtle" Color="#151820"/>
+    <SolidColorBrush x:Key="ModeProgress" Color="#F5C77C"/><SolidColorBrush x:Key="ModeReward" Color="#D9B878"/>
+</ResourceDictionary>

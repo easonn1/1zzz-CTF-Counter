@@ -1,0 +1,56 @@
+<UserControl x:Class="OneZzz.StudyPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="clr-namespace:OneZzz">
+    <Grid>
+        <Grid.ColumnDefinitions><ColumnDefinition Width="195"/><ColumnDefinition/></Grid.ColumnDefinitions>
+        <Border Background="{DynamicResource ModeSidebar}" BorderBrush="{DynamicResource ModeLine}" BorderThickness="0,0,1,0">
+            <DockPanel Margin="14,24,14,20">
+                <Button DockPanel.Dock="Bottom" Click="EditMotto" Background="{DynamicResource ModeSurfaceRaised}" BorderBrush="{DynamicResource ModeGlassLine}" Padding="13" Margin="0,14,0,0" HorizontalContentAlignment="Stretch" ToolTip="点击修改这句话" AutomationProperties.AutomationId="study-edit-motto">
+                    <StackPanel><TextBlock x:Name="StudyMotto" Text="把时间，留给成长。" FontFamily="华文行楷,楷体,Microsoft YaHei UI" FontSize="25" TextWrapping="Wrap" Foreground="{DynamicResource NeonInk}" MaxHeight="100" TextTrimming="CharacterEllipsis"/><Border Height="2" Width="38" Background="{DynamicResource NeonInk}" CornerRadius="1" HorizontalAlignment="Left" Margin="0,12,0,0"/></StackPanel>
+                </Button>
+                <DockPanel>
+                    <StackPanel DockPanel.Dock="Top"><TextBlock Text="我的课程" FontSize="11" Foreground="{DynamicResource ModeSoftText}" Margin="10,0,0,6"/><TextBlock Text="滚轮切换 · 长按拖动排序" FontSize="10" Foreground="{DynamicResource ModeMuted}" Margin="10,0,0,14"/></StackPanel>
+                    <ScrollViewer x:Name="CourseScroll" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" PreviewMouseWheel="CourseWheel"><StackPanel x:Name="CourseNavigation"/></ScrollViewer>
+                </DockPanel>
+            </DockPanel>
+        </Border>
+        <Grid Grid.Column="1" IsHitTestVisible="False" Opacity="0.025" ClipToBounds="True"><Viewbox Margin="10,0,-40,0"><TextBlock Text="1zzz" FontFamily="Segoe UI" FontStyle="Italic" FontWeight="Bold" FontSize="340" Foreground="{DynamicResource NeonInk}"/></Viewbox></Grid>
+        <Grid Grid.Column="1" Margin="26,22,26,16">
+            <Grid.RowDefinitions><RowDefinition Height="64"/><RowDefinition Height="180"/><RowDefinition Height="108"/><RowDefinition Height="42"/><RowDefinition/><RowDefinition Height="30"/></Grid.RowDefinitions>
+            <Grid Margin="0,0,0,16">
+                <StackPanel><TextBlock Text="把每一分，积成底气" FontSize="23" FontWeight="SemiBold"/><TextBlock Text="按下开始，或直接记下今天的投入。" Foreground="{DynamicResource ModeMuted}" FontSize="11" Margin="0,6,0,0"/></StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center"><Button Content="导出" Click="Export" Style="{StaticResource Secondary}" Margin="0,0,8,0"/><Button Content="＋ 新课程" Click="AddCourse" Style="{StaticResource Secondary}" Margin="0,0,8,0" AutomationProperties.AutomationId="study-add-course"/><Button Content="＋ 录入时长" Click="AddDuration" Style="{StaticResource Primary}" AutomationProperties.AutomationId="study-add-duration"/></StackPanel>
+            </Grid>
+            <Grid Grid.Row="1" Margin="0,0,0,14">
+                        <Grid.ColumnDefinitions><ColumnDefinition Width="1.35*"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+                        <Border Style="{StaticResource GlassCard}" Padding="18,12" Margin="0,0,12,0">
+                            <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="1.2*"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+                                <Ellipse Grid.ColumnSpan="2" Style="{StaticResource BadgeSeal}"/>
+                                <StackPanel VerticalAlignment="Center" Margin="0,0,12,0"><TextBlock Text="累计学习" FontSize="12" Foreground="{DynamicResource ModeSoftText}"/><Viewbox Height="59" Stretch="Uniform" StretchDirection="DownOnly" HorizontalAlignment="Left" Margin="0,1,12,4"><TextBlock x:Name="TotalTime" FontSize="46" FontWeight="Bold" FontFamily="Segoe UI" Foreground="{DynamicResource ModeText}"/></Viewbox><TextBlock Text="投入的每一分钟，都算数" FontSize="10" Foreground="{DynamicResource ModeMuted}"/></StackPanel>
+                                <StackPanel Grid.Column="1" VerticalAlignment="Center"><TextBlock x:Name="Milestone" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource ModeAccentSoft}" TextWrapping="Wrap"/><TextBlock x:Name="MilestoneHint" FontSize="11" Foreground="{DynamicResource ModeSoftText}" Margin="0,8,0,12" TextWrapping="Wrap"/><ProgressBar x:Name="HourProgress" Style="{StaticResource QuietProgress}"/><TextBlock Text="慢慢来，也是在向前" FontSize="10" Foreground="{DynamicResource ModeMuted}" Margin="0,7,0,0"/></StackPanel>
+                            </Grid>
+                        </Border>
+                        <Border Grid.Column="1" Background="{DynamicResource ModeSurface}" CornerRadius="16" Padding="16,12">
+                            <Grid><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+                                <local:WeekActivity x:Name="Weekly" AutomationProperties.AutomationId="study-weekly"/>
+                                <UniformGrid Grid.Row="2" Columns="3" Margin="0,8,0,0"><StackPanel><TextBlock Text="今日" FontSize="10" Foreground="{DynamicResource ModeMuted}"/><Viewbox Height="24" Stretch="Uniform" StretchDirection="DownOnly" HorizontalAlignment="Left" Margin="0,3,6,0"><TextBlock x:Name="TodayTime" FontSize="16" FontFamily="Segoe UI" Foreground="{DynamicResource ModeProgress}"/></Viewbox></StackPanel><StackPanel><TextBlock Text="本月" FontSize="10" Foreground="{DynamicResource ModeMuted}"/><Viewbox Height="24" Stretch="Uniform" StretchDirection="DownOnly" HorizontalAlignment="Left" Margin="0,3,6,0"><TextBlock x:Name="MonthTime" FontSize="16" FontFamily="Segoe UI" Foreground="{DynamicResource ModeProgress}"/></Viewbox></StackPanel><StackPanel><TextBlock Text="今日目标" FontSize="10" Foreground="{DynamicResource ModeMuted}"/><TextBlock x:Name="GoalTime" FontSize="11" Foreground="{DynamicResource ModeSoftText}" Margin="0,5,0,0"/><ProgressBar x:Name="DayProgress" Maximum="3600" Style="{StaticResource QuietProgress}" Margin="0,5,2,0" ToolTip="今日目标 60分钟"/></StackPanel></UniformGrid>
+                            </Grid>
+                        </Border>
+                    </Grid>
+                    <Border Grid.Row="2" Style="{StaticResource GlassCard}" Padding="16,10" Margin="0,0,0,14">
+                <Grid><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                    <StackPanel><TextBlock x:Name="TimerCaption" Text="准备学习" FontSize="10" Foreground="{DynamicResource ModeAccent}"/><TextBlock x:Name="TimerCourse" FontSize="17" FontWeight="SemiBold" Margin="0,4,8,3" TextTrimming="CharacterEllipsis" Cursor="Hand" MouseLeftButtonUp="EditActiveCourse" ToolTip="点击修改课程"/><TextBlock x:Name="TimerHint" Text="选好课程，点开始即可；也可以直接录入时长。" FontSize="10" Foreground="{DynamicResource ModeMuted}"/></StackPanel>
+                    <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center"><TextBlock x:Name="Clock" Text="00:00:00" FontFamily="Consolas" FontSize="32" Foreground="{DynamicResource ModeAccentSoft}" Margin="0,0,16,0"/><Button x:Name="StartPause" Content="开始学习" Click="ToggleTimer" Style="{StaticResource Primary}" Margin="0,0,8,0" MinWidth="85" AutomationProperties.AutomationId="study-start-pause"/><Button x:Name="Finish" Content="结束" Click="FinishTimer" Style="{StaticResource Secondary}" IsEnabled="False" AutomationProperties.AutomationId="study-finish"/></StackPanel>
+                </Grid>
+            </Border>
+            <Grid Grid.Row="3" Margin="0,0,0,8"><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><Grid Margin="0,0,14,0"><TextBox x:Name="Search" TextChanged="SearchChanged" AutomationProperties.AutomationId="study-search"/><TextBlock x:Name="SearchHint" Text="⌕   搜索课程或学到哪里" Margin="12,0" Foreground="{DynamicResource ModeMuted}" IsHitTestVisible="False"/></Grid><StackPanel Grid.Column="1" Orientation="Horizontal"><Button x:Name="CourseTab" Content="我的课程" Click="ShowCourses" Style="{StaticResource Secondary}" Margin="0,0,6,0" AutomationProperties.AutomationId="study-courses-tab"/><Button x:Name="RecordTab" Content="学习记录" Click="ShowRecords" Style="{StaticResource Secondary}" AutomationProperties.AutomationId="study-records-tab"/></StackPanel></Grid>
+            <Border Grid.Row="4" CornerRadius="14" BorderBrush="{DynamicResource ModeGlassLine}" BorderThickness="1" Background="{DynamicResource ModeTable}" Padding="0,3">
+                <Grid><DataGrid x:Name="Courses" SelectionChanged="SelectCourse" AutomationProperties.AutomationId="study-courses">
+                    <DataGrid.Columns><DataGridTemplateColumn Header="课程 · 点击修改" Width="*" MinWidth="160"><DataGridTemplateColumn.CellTemplate><DataTemplate><StackPanel><Button Click="EditCourseTitle" Style="{StaticResource TextAction}" ToolTip="点击修改课程" AutomationProperties.AutomationId="course-edit"><TextBlock Text="{Binding Name}" TextTrimming="CharacterEllipsis"/></Button><TextBlock Text="{Binding Chapter}" FontSize="10" Foreground="{DynamicResource ModeMuted}" Margin="0,4,0,0" TextTrimming="CharacterEllipsis"/></StackPanel></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn><DataGridTextColumn Header="累计投入" Binding="{Binding Duration}" Width="110"/><DataGridTextColumn Header="最近学习" Binding="{Binding Last}" Width="100"/><DataGridTemplateColumn Header="" Width="55"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="删除" Click="DeleteCourse" Style="{StaticResource TextAction}" Foreground="#C397AA" FontSize="11" ToolTip="删除这门课程" AutomationProperties.AutomationId="course-delete"/></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn></DataGrid.Columns>
+                </DataGrid><DataGrid x:Name="Records" Visibility="Collapsed" AutomationProperties.AutomationId="study-records"><DataGrid.Columns><DataGridTextColumn Header="日期" Binding="{Binding Date}" Width="100"/><DataGridTemplateColumn Header="课程 / 记录 · 点击修改" Width="*" MinWidth="130"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Click="EditRecordTitle" Style="{StaticResource TextAction}" ToolTip="点击修改本次学习记录" AutomationProperties.AutomationId="study-record-edit"><TextBlock Text="{Binding Course}" TextTrimming="CharacterEllipsis"/></Button></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn><DataGridTextColumn Header="时长" Binding="{Binding Duration}" Width="105"/><DataGridTextColumn Header="方式" Binding="{Binding Method}" Width="80"/><DataGridTextColumn Header="学到哪里" Binding="{Binding Chapter}" Width="*"/></DataGrid.Columns></DataGrid><TextBlock x:Name="Empty" Text="先添加一门课程，记下你的第一段学习。" HorizontalAlignment="Center" Foreground="{DynamicResource ModeMuted}" IsHitTestVisible="False" Visibility="Collapsed"/></Grid>
+            </Border>
+            <Grid Grid.Row="5" Margin="0,8,0,0"><local:AchievementFlash x:Name="Feedback"/><TextBlock x:Name="DataNotice" FontSize="10" Foreground="{DynamicResource ModeMuted}" HorizontalAlignment="Right"/></Grid>
+        </Grid>
+    </Grid>
+</UserControl>
